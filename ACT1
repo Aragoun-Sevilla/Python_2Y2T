@@ -1,0 +1,13 @@
+#Activity1
+
+myActivity1 = {"FirstName": " Aragourn Bhoromir G Sevilla",
+               "Course": " BSIT AGD",
+               "Section" : " TX21",
+               "Subject": " IT0011 - Itegrative Programming and Technologies",
+               "Schedule" : " Thursday - 15:00 - 16:50/ 17:00 - 18:50"}
+
+print("Name     :", myActivity1["FirstName"])
+print("Course   :", myActivity1["Course"])
+print("Section  :", myActivity1["Section"])
+print("Subject  :", myActivity1["Subject"])
+print("Schedule :", myActivity1["Schedule"])
