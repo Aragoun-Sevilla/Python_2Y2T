@@ -1,0 +1,20 @@
+#Problem 1. Create a python program ask the user to enter a number. Use if, elif, and else to check:
+#• If the number is positive → print "Positive"
+#• If the number is negative → print "Negative"
+#• If the number is zero → print "Zero"
+#CODE
+number = int (input("Enter Number: "))
+if number < 0:
+    print("Negative")
+elif number > 0:
+    print("Positive")
+else: 
+    print("Zero")
+
+#Problem 2. Print numbers from 1 to n but skip numbers divisible by 2.
+#Where n = number input by the user
+#CODE
+number = int(input("Enter number: "))
+for x in range (number):
+    if x % 2 != 0:
+        print (x)
