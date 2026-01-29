@@ -1,0 +1,40 @@
+Part 1: Lists
+1. Create a list of your 5 favorite fruits.
+2. Print the first and last items using indexing.
+3. Add a new fruit to the list.
+
+fruit = (["Mango", "Guyabano", "Apple", "Longan", "Melon"])
+
+print("Fruit List", fruit)
+print("First Fruit: ",fruit[0])
+print("Last Fruit: ",fruit[-1])
+
+fruit.append ("Watermelon")
+
+print("Updated List: ",fruit)
+
+
+Part 2: Tuples
+1. Create a tuple of 4 different colors.
+2. Try to change one element of the tuple and observe what happens.
+3. Use a loop to print each color.
+
+colors = ("Cyan", "Magenta", "Yellow", "Black")
+
+for colors in colors:
+    print(colors)
+
+
+Part 3: Sets
+1. Create a set of 5 numbers, with at least one duplicate.
+2. Print the set and observe what happens to the duplicate.
+3. Add a new number to the set.
+4. Remove a number from the set
+
+numbers= {1 , 2, 3, 3, 4}
+print("Initial list",numbers)
+
+numbers.add (5)
+numbers.remove(1)
+
+print("Updated List =",numbers)
